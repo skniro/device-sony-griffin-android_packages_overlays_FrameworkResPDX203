@@ -1,4 +1,4 @@
-﻿# android_packages_overlays_FrameworkResPDX203
+# device-sony-griffin-android_packages_overlays_FrameworkResPDX203
 
 RRO overlay (`FrameworkRes-PDX203-Overlay`) for OEM partition on `device-sony-griffin`.
 
