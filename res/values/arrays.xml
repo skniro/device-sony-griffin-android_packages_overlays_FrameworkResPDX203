@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer-array name="config_autoBrightnessDisplayValuesNits">
+        <item>5</item>
+        <item>5</item>
+        <item>6</item>
+        <item>12</item>
+        <item>24</item>
+        <item>33</item>
+        <item>39</item>
+        <item>87</item>
+        <item>102</item>
+        <item>120</item>
+        <item>129</item>
+        <item>141</item>
+        <item>180</item>
+        <item>309</item>
+        <item>438</item>
+        <item>540</item>
+        <item>648</item>
+        <item>726</item>
+        <item>765</item>
+    </integer-array>
+    <string-array name="config_nightDisplayColorTemperatureCoefficients">
+        <item>0.0000000000</item>
+        <item>0.0000000000</item>
+        <item>1.0000000000</item>
+        <item>0.0000000000</item>
+        <item>0.0001636364</item>
+        <item>0.3352000000</item>
+        <item>0.0000000000</item>
+        <item>0.0003496503</item>
+        <item>-0.4376923077</item>
+    </string-array>
+    <string-array name="config_nightDisplayColorTemperatureCoefficientsNative">
+        <item>0.0000000000</item>
+        <item>0.0000000000</item>
+        <item>1.0000000000</item>
+        <item>0.0000000000</item>
+        <item>0.0001636364</item>
+        <item>0.3352000000</item>
+        <item>0.0000000000</item>
+        <item>0.0003496503</item>
+        <item>-0.4376923077</item>
+    </string-array>
+    <array name="config_screenBrightnessNits">
+        <item>0.0</item>
+        <item>2.0</item>
+        <item>20.63</item>
+        <item>40.59</item>
+        <item>60.55</item>
+        <item>80.51</item>
+        <item>100.47</item>
+        <item>120.43</item>
+        <item>140.39</item>
+        <item>160.35</item>
+        <item>180.31</item>
+        <item>200.28</item>
+        <item>220.24</item>
+        <item>240.2</item>
+        <item>260.16</item>
+        <item>280.12</item>
+        <item>300.08</item>
+        <item>320.04</item>
+        <item>340.0</item>
+    </array>
+</resources>

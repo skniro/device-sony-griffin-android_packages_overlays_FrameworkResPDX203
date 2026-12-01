@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="dimen" name="config_brightnessUtilsGamma">2.45</item>
+    <dimen name="config_viewConfigurationTouchSlop">16.0dip</dimen>
+</resources>
